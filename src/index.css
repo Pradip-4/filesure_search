@@ -1,0 +1,37 @@
+* { box-sizing: border-box; }
+body { margin: 0; font-family: system-ui, sans-serif; background: #f5f7f9; color: #14213d; }
+main { max-width: 1100px; margin: auto; padding: 24px 16px; }
+.search label { display: block; margin-bottom: 8px; }
+.search input { width: 100%; padding: 14px; font-size: 17px; border: 2px solid #0b5c8e; border-radius: 6px; }
+table { width: 100%; border-collapse: collapse; background: #fff; }
+th, td { padding: 12px; text-align: left; border-bottom: 1px solid #d9e0e7; vertical-align: top; }
+.muted { color: #52606d; font-size: 14px; overflow-wrap: anywhere; }
+.match { color: #0b5c8e; font-size: 13px; }
+button { margin-top: 16px; padding: 12px 20px; }
+@media (max-width: 700px) {
+  thead { display: none; }
+  table, tbody, tr, td { display: block; }
+  tr { border: 1px solid #d9e0e7; border-radius: 8px; margin-bottom: 12px; background: #fff; }
+  td { border: 0; padding: 6px 12px; }
+  td[data-label]::before { content: attr(data-label) ": "; color: #52606d; }
+}
+
+.filters { display: flex; flex-wrap: wrap; gap: 12px; align-items: end; margin-top: 16px; }
+.filters label { display: flex; flex-direction: column; gap: 6px; flex: 1 1 200px; max-width: 280px; }
+.filters select { height: 44px; padding: 0 10px; font: inherit; border: 1px solid #b8c4cf; border-radius: 6px; background: #fff; }
+.filters button { height: 44px; margin: 0; }
+
+.same { display: inline-block; margin-left: 8px; padding: 2px 8px; font-size: 12px; background: #fff1d6; color: #7a4900; border-radius: 4px; }
+.badge { white-space: nowrap; padding: 4px 10px; border-radius: 4px; background: #eef1f4; }
+.badge.active { background: #e3f2e9; color: #1b6b45; }
+.badge.amalgamated { background: #e7edf8; color: #33538a; }
+.badge.strike-off { background: #fbeaea; color: #9b2c2c; }
+.badge.under-liquidation { background: #fff1d6; color: #7a4900; }
+button.link { margin: 0; padding: 8px 0; border: 0; background: none; color: #0b5c8e; cursor: pointer; white-space: nowrap; }
+.notice { background: #e7edf8; padding: 12px; border-radius: 6px; }
+.empty { background: #fff; border: 1px solid #d9e0e7; border-radius: 8px; padding: 24px; }
+.empty button { margin-right: 8px; }
+dialog { width: min(520px, 92vw); border: 0; border-radius: 10px; padding: 24px; color: #14213d; }
+dialog::backdrop { background: rgba(20, 33, 61, 0.5); }
+dt { color: #52606d; font-size: 13px; }
+dd { margin: 2px 0 12px; overflow-wrap: anywhere; }
